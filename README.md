@@ -7,9 +7,9 @@ IoT Engineering scholarship student at KMITL
 I started learning web development 6 months ago with HTML, CSS, and JavaScript. I now have experience with the PERN stack and am preparing for an internship. I am particularly interested in web development and AI.
 
 * 🌍  I'm based in Bangkok Thailand  
-* 🖥️  See my portfolio at [My Port](http://www.instagram.com/bosssss.sp/)  
+* 🖥️  See my portfolio at [My Port](https://setthapong-portfolio.vercel.app/)  
 * ✉️  You can contact me at [setthapong.thansirisuntorn@gmail.com](mailto:setthapong.thansirisuntorn@gmail.com)  
-* 🚀  I'm currently working on [SuperTool](http://super-tool-wine.vercel.app/)  
+* 🚀  I'm currently working on [MangoMind](https://ai-see.vercel.app/)  
 * 🧠  I'm currently learning Next.js, Typescript, Go  
 * 👥  I'm looking to collaborate on web development with AI integration  
 * 💬  Ask me about being a fast learner who can adapt to any situation  
